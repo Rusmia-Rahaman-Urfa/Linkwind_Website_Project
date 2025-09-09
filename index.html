@@ -1,0 +1,317 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linkwind Website</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <style type="text/tailwindcss">
+          body {
+            background-image: linear-gradient(132deg, rgb(90, 90, 151) 0%, darkcyan 100%);
+            min-height: 100vh;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+          }
+          /* home page */
+          .hero-section {
+            background: linear-gradient(135deg, black (94, 71, 71) 0%, rgb(30, 30, 68), #17153b 100%);
+          }
+    </style>
+  </head>
+  <body>
+    <nav class="fixed top-0 w-full bg-[#092447] bg-opacity-80 backdrop-blur-lg z-50 py-4">
+        <div class="max-w-7xl mx-auto px-5 flex justify-between items-center ">
+            <div class="flex items-center space-x-8">
+            <div class="text-4xl font-bold text-white">
+                <span>Lindwind</span>
+            </div>
+            <ul class="flex space-x-8 list-none ml-8">
+                <li><a href="#home" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Company</a></li>
+                <li><a href="#marketplace" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Marketplace</a></li>
+                <li><a href="#features" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Features</a></li>
+                <li><a href="#team" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Team</a></li>
+                <li><a href="#contact" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Contact</a></li>
+            </ul>
+        </div>
+         <div class="flex items-center space-x-4">
+            <a href="#" class="text-white font-medium hover:text-amber-400 transition-colors duration-300">Log in</a>
+            <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-teal-400 hover:text-teal-400">Get started</button>
+        </div>
+    </div>
+    </nav>
+
+    <!--Home-->
+        <section class="min-h-screen flex items-center pt-20 hero-section" id="home">
+        <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16 items-center">
+            <div class="pr-8">
+                <h1 class=" text-5xl font-bold mb-2 py-2">Building digital products & brands</h1>
+                <p class="text-gray-200 text-lg mb-8 leading-relaxed">
+                    Here at flowbite we focus on markets where technology, innovation, and capital can unlock long-term value and drive economic growth.
+                </p>
+                <div class="flex flex-wrap gap-4 mb-8">
+                    <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-teal-400 hover:text-teal-400">Start 30 day free trial</button>
+                    <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-teal-400 hover:text-teal-400">Pricing & FAQ</button>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="images/Marketing Strategy 1.png" alt="home" class="rounded-lg w-[400px] h-[510px] ">
+            </div>
+        </div>
+        </section>
+        <!-- Logo Section -->
+        <div class="max-w-7xl mx-auto px-5 py-8 md:py-12"></div>
+            <nav class="items-center justify-between">
+                <img src="images/Logos.png" class="w-full h-auto" alt="logos">
+            </nav>
+        </div>
+        
+    <!--feautures part 1-->
+    <section class="min-h-screen pt-20 pb-20 text-white bg-gradient-to-r from-blue-900 to-teal-700 flex flex-col items-center" id="features">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16 items-center">
+        <div class="pr-8">
+            <h1 class="text-5xl font-medium mb-2 py-4">Work with tools you already use</h1>
+            <p class="text-gray-200 text-lg mb-8 leading-relaxed">
+                Deliver great service experiences fast - without the complexity of traditional ITSM solutions. Accelerate critical development work, eliminate toil, and deploy changes with ease.
+            </p>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Continous Integration and deployment</p>
+            </div>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Development workflow</p>
+            </div>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Knowledge management</p>
+            </div>
+        </div>
+        <div class="md:order-1 flex justify-center mt-8 md:mt-0">
+            <img src="images/features-11.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+        </div>
+    </div>
+     <!--feature part 2-->
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16 items-center mt-20">
+        <div class="pr-8 md:order-2">
+            <h1 class="text-5xl font-medium mb-2 py-4">We invest in the world's potential</h1>
+            <p class="text-gray-200 text-lg mb-8 leading-relaxed">
+                Deliver great service experiences fast - without the complexity of traditional ITSM solutions. Accelerate critical development work, eliminate toil, and deploy changes with ease.
+            </p>
+            <!---->
+                <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Dynamic Reports and dashboards</p>
+            </div>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Templates for everyone</p>
+            </div>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Development workflow</p>
+            </div>
+               <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Limitless business automation</p>
+            </div>
+            <div  class="flex justify-center">
+                <img src="images/Vector.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+            <p class="font-bold px-1">Knowledge management</p>
+            </div>
+            <!---->
+        </div>
+        <div class="md:order-1 flex justify-center mt-8 md:mt-0">
+            <img src="images/feature-21.png" alt="features" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+        </div>
+    </div>
+</section>
+    <!--feature complete-->
+        <!--social proof -->
+    <section class="min-h-screen pt-20 pb-20 text-white bg-gradient-to-r from-blue-900 to-teal-700 flex flex-col items-center" id="">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+        <div class="pr-8">
+            <h1 class="text-2xl mb-2 py-4">Trusted Worldwide</h1>
+            <h1 class="text-5xl font-bold mb-2 py-2">
+                Trusted by over 600 million users and 10,000 teams
+            </h1>
+            <p class="text-gray-200 text-lg mb-8 leading-relaxed">Our rigorous security and compliance standards are at the heart of all we do. We work tirelessly to protect you and your customers.</p>
+        </div>
+        <div class="flex justify-center">
+            <p class="font-bold px-1 ">Explore Legality Guide</p>
+            <img src="images/Arrow.png" alt="social" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+        </div>
+        <div class="flex justify-center">
+            <p class="font-bold px-1">Visit the Trust Center</p>
+            <img src="images/Arrow.png" alt="social" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+        </div>
+        </div>
+        <div class="md:order-1 flex justify-center mt-8 md:mt-0">
+            <img src="images/Stats.png" alt="social" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+        </div>
+    </div>
+    </section>
+    <!--Testimonials-->
+    <section class="min-h-screen flex items-center justify-center pt-20 pb-20 text-white bg-gradient-to-r from-blue-900 to-teal-700" id="">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+        <img src="images/Colon.png" alt="Quote icon" class="w-16 h-16 mx-auto mb-4 opacity-70">
+        
+        <p class="text-gray-200 text-xl md:text-2xl mb-8 leading-relaxed font-light italic">
+            "Flowbite is just awesome. It contains tons of predesigned components and pages starting from login screen to complex dashboard. Perfect choice for your next SaaS application."
+        </p>
+
+        <div class="flex flex-col items-center">
+            <img src="images/CEO.jpg" alt="Micheal Gough" class="w-16 h-16 rounded-full border-2 border-gray-400 mb-2">
+            <p class="font-bold text-base md:text-lg">Micheal Gough</p>
+            <p class="text-gray-300 text-sm md:text-base">CEO at Google</p>
+        </div>
+    </div>
+</section>
+<!--Pricing-->
+<section class="py-20" id="marketplace">
+    <div class="max-w-7xl mx-auto px-5">
+        <h2 class="text-center text-4xl font-bold mb-16 text-white">Pay as you grow</h2>
+        <p class="text-gray-200 mb-4 text-center">Here at flowbite we focus on markets where technology, innovation, and capital</p>
+        <p class="text-gray-200 mb-4 text-center">can unlock long-term value and drive economic growth.</p>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-700 bg-opacity-50 p-8 rounded-xl border border-gray-600 text-center">
+                <h3 class="text-teal-400 text-xl font-semibold mb-4">Starter</h3>
+                <p class="text-gray-200 mb-4 text-center">Great for personal use and for your </p>
+                <p class="text-gray-200 mb-4 text-center">side projects</p>
+                <div class="flex justify-center">
+                    <p class="text-center text-4xl font-bold mb-16 text-white px-2">$49</p>
+                    <p class="class=text-gray-200 mb-4 text-center">/month</p>
+                </div>
+                <div class="flex justify-center">
+                  <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                  <p class="font-bold px-1 ">Individual Configuration</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">No setup, monthly, or hidden fees</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Team size: </p>
+                   <p class="font-bold px-1 text-sky-300" >1 developer</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Premium support: </p>
+                    <p class="font-bold px-1 text-sky-300">6 months</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Free updates: </p>
+                    <p class="font-bold px-1 text-sky-300"> 6 months </p>
+                </div>
+                <div class="flex flex-wrap gap-4 mb-8 justify-center py-6">
+                    <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-sky-400 hover:text-sky-400">Get started</button>
+                </div>
+                </div> 
+                <!--P_2-->
+                <div class="bg-gray-700 bg-opacity-50 p-8 rounded-xl border border-gray-600 text-center">
+                    <h3 class="text-teal-400 text-xl font-semibold mb-4">Company</h3>
+                    <p class="text-gray-200 mb-4 text-center">Best for large scale uses and extended </p>
+                    <p class="text-gray-200 mb-4 text-center">redistribution rights.</p>
+                <div class="flex justify-center">
+                    <p class="text-center text-4xl font-bold mb-16 text-white px-2">$99</p>
+                    <p class="class=text-gray-200 mb-4 text-center">/month</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Individual Configuration</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">No setup, monthly, or hidden fees</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Team size: </p>
+                    <p class="font-bold px-1 text-sky-300" >10 developer</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Premium support: </p>
+                    <p class="font-bold px-1 text-sky-300">24 months</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Free updates: </p>
+                    <p class="font-bold px-1 text-sky-300"> 24 months </p>
+                </div>
+                <div class="flex flex-wrap gap-4 mb-8 justify-center py-6">
+                    <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-sky-400 hover:text-sky-400">Get started</button>
+                </div>
+            </div> 
+            <!--P_2-->
+            <div class="bg-gray-700 bg-opacity-50 p-8 rounded-xl border border-gray-600 text-center">
+                <h3 class="text-teal-400 text-xl font-semibold mb-4">Enterprise</h3>
+                <p class="text-gray-200 mb-4 text-center">Best for large scale uses and extended </p>
+                <p class="text-gray-200 mb-4 text-center">redistribution rights.</p>
+                <div class="flex justify-center">
+                    <p class="text-center text-4xl font-bold mb-16 text-white px-2">$499</p>
+                    <p class="class=text-gray-200 mb-4 text-center">/month</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Individual Configuration</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">No setup, monthly, or hidden fees</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Team size: </p>
+                    <p class="font-bold px-1 text-sky-300" >100+ developers</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Premium support: </p>
+                    <p class="font-bold px-1 text-sky-300">36 months</p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/Tik.png" alt="pricing" class="max-w-full h-auto object-contain shadow-2xl rounded-lg">
+                    <p class="font-bold px-1 ">Free updates: </p>
+                    <p class="font-bold px-1 text-sky-300"> 36 months </p>
+                </div>
+                <div class="flex flex-wrap gap-4 mb-8 justify-center py-6">
+                    <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-sky-400 hover:text-sky-400">Get started</button>
+                </div>
+            </div> <!--Pricing complete-->
+        </div>
+    </div>
+</section>
+<!--CTA-->
+<section class="flex justify-center items-center py-20 px-4 md:px-0">
+    <div class="max-w-4xl w-full mx-auto p-12 bg-transparent text-center border-2 border-gray-400 rounded-3xl shadow-lg">
+        <h2 class="text-center text-4xl font-bold mb-16 text-white">Start your trial today</h2>
+        <p class="text-gray-200 mb-4 text-center">Try Flowbite Platform for 30 days. No credit card reuired.</p>
+        <div class="flex flex-wrap gap-4 mb-8 justify-center py-6">
+            <button class="bg-transparent text-amber-400 border-2 border-gray-600 px-4 py-2 rounded-full transition-colors duration-300 hover:border-sky-400 hover:text-sky-400">Free trial for 30 days</button>
+        </div>
+    </div>
+</section>
+<!--footer-->
+<footer class="bg-gray-300 text-center py-12 border-t border-gray-600">
+    <div class="max-w-7xl mx-auto px-5 text-center">
+        <img src="images/Lindwind Logo2.png" alt="Lindwind Logo" class="w-25 h-25 mx-auto mb-4 opacity-70">
+        <p class="text-gray-400 text-sm">&copy; 2022 Flowbite, Inc. All rights reserved.</p>
+        <div class="flex items-center space-x-3 justify-center items-center">
+            <div>
+                <img src="images/Social Links.png" alt="social links" class="justify-center items-center">
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
+
+
+
+      
